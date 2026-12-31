@@ -1,0 +1,92 @@
+{
+  "version": "2027.1",
+  "published": "2026-12-30",
+  "source": "https://parsimony.com/blog/2027-mid-market-erp-pricing-and-implementation-cost-benchmark",
+  "currency": "USD",
+  "vendors": [
+    {
+      "id": "parsimony-seedling",
+      "name": "Parsimony ERP Seedling (Self-Serve ERPNext)",
+      "pricingModel": "flat_instance",
+      "baseMonthlyUsd": 49.95,
+      "perUserMonthlyUsd": 0,
+      "implementationLowUsd": 0,
+      "implementationHighUsd": 999,
+      "annualRenewalEscalatorPct": 0,
+      "openSource": true,
+      "notes": "Self-serve ERPNext v16 instance with unlimited users; optional $999 fixed-price Operations Analysis for managed migration."
+    },
+    {
+      "id": "parsimony-managed",
+      "name": "Parsimony Managed Cloud ERP (ERPNext)",
+      "pricingModel": "managed_flat",
+      "baseMonthlyUsd": 1500,
+      "perUserMonthlyUsd": 0,
+      "implementationLowUsd": 12000,
+      "implementationHighUsd": 35000,
+      "annualRenewalEscalatorPct": 0,
+      "openSource": true,
+      "notes": "Managed Frappe/ERPNext stack with unlimited users, custom supply-chain/QC workflows, and fixed $999 Operations Analysis entry."
+    },
+    {
+      "id": "netsuite",
+      "name": "Oracle NetSuite Mid-Market",
+      "pricingModel": "platform_plus_seat",
+      "baseMonthlyUsd": 1999,
+      "perUserMonthlyUsd": 129,
+      "implementationLowUsd": 45000,
+      "implementationHighUsd": 120000,
+      "annualRenewalEscalatorPct": 12,
+      "openSource": false,
+      "notes": "Base license + per-user seats + add-on modules (WMS, OneWorld, SuiteCommerce) + renewal uplift."
+    },
+    {
+      "id": "odoo-enterprise",
+      "name": "Odoo Enterprise (Custom Plan)",
+      "pricingModel": "per_seat",
+      "baseMonthlyUsd": 0,
+      "perUserMonthlyUsd": 46.8,
+      "implementationLowUsd": 18000,
+      "implementationHighUsd": 55000,
+      "annualRenewalEscalatorPct": 5,
+      "openSource": false,
+      "notes": "Per-user pricing plus Odoo.sh hosting workers and partner customization fees."
+    },
+    {
+      "id": "acumatica",
+      "name": "Acumatica Distribution / Commerce Edition",
+      "pricingModel": "transaction_tier",
+      "baseMonthlyUsd": 2600,
+      "perUserMonthlyUsd": 0,
+      "implementationLowUsd": 40000,
+      "implementationHighUsd": 100000,
+      "annualRenewalEscalatorPct": 8,
+      "openSource": false,
+      "notes": "Unlimited users billed by commercial transaction volume tier; VAR-only implementation."
+    },
+    {
+      "id": "sap-business-one",
+      "name": "SAP Business One Cloud",
+      "pricingModel": "per_seat",
+      "baseMonthlyUsd": 500,
+      "perUserMonthlyUsd": 108,
+      "implementationLowUsd": 35000,
+      "implementationHighUsd": 95000,
+      "annualRenewalEscalatorPct": 7,
+      "openSource": false,
+      "notes": "Professional vs Limited user licenses plus HANA hosting and VAR implementation."
+    },
+    {
+      "id": "cin7-core",
+      "name": "Cin7 Core (Inventory + Accounting Sync)",
+      "pricingModel": "tier_plus_addon",
+      "baseMonthlyUsd": 599,
+      "perUserMonthlyUsd": 35,
+      "implementationLowUsd": 5000,
+      "implementationHighUsd": 18000,
+      "annualRenewalEscalatorPct": 6,
+      "openSource": false,
+      "notes": "Inventory/order management requiring separate accounting ledger (QuickBooks/Xero)."
+    }
+  ]
+}

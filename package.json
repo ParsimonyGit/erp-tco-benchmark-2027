@@ -1,0 +1,27 @@
+{
+  "name": "@parsimony/erp-tco-benchmark-2027",
+  "version": "1.0.0",
+  "description": "Open-source 2027 Mid-Market Cloud ERP 3-Year Total Cost of Ownership (TCO) dataset & zero-dependency ESM calculator comparing ERPNext/Parsimony, NetSuite, Odoo Enterprise, Acumatica, Cin7 Core, and SAP Business One.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "erp",
+    "erpnext",
+    "netsuite",
+    "odoo",
+    "tco",
+    "cloud-erp",
+    "supply-chain",
+    "ecommerce-erp",
+    "2027-benchmark"
+  ],
+  "homepage": "https://parsimony.com/blog/2027-mid-market-erp-pricing-and-implementation-cost-benchmark",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ParsimonyGit/erp-tco-benchmark-2027.git"
+  },
+  "license": "MIT"
+}
